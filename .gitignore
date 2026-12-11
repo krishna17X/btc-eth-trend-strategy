@@ -1,0 +1,11 @@
+# market data: download with `python get_data.py`
+data/
+
+# python / jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store

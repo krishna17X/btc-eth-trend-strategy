@@ -1,0 +1,10 @@
+check,BTC value,ETH value,BTC pass,ETH pass,verdict
+Surrogate reproduces the strategy's long / not-long decision (mean CV AUC >= 0.85),0.9399265360652513,0.9390605967787156,True,True,Positive
+Reproduction holds in every period (weakest CV fold AUC >= 0.75),0.9149958228905597,0.8077258363299552,True,True,Positive
+Surrogate beats the base rate by at least 10 accuracy points,14.095940959409589,22.214022140221402,True,True,Positive
+Strategy-input features carry at least 60% of SHAP importance,88.12734102549943,82.36112333611548,True,True,Positive
+Leading trend feature raises P(long) in the partial dependence (rank correlation >= 0.5),0.9663511714000068,0.8944271909999157,True,True,Positive
+SHAP ranking is stable across the sample (top-5 overlap between halves >= 3),5.0,4.0,True,True,Positive
+Standalone direction model has out-of-sample skill (AUC >= 0.55 and permutation p < 0.05),0.5058911360845458,0.4989602311628933,False,False,Negative
+Direction-model conviction ranks the strategy's trade returns (rank correlation >= 0.10),-0.11366619784341304,-0.01278132814670742,False,False,Negative
+Trades the direction model agrees with win more often than trades it disagrees with,-11.111111111111107,5.64042303172738,False,True,Negative

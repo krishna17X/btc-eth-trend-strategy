@@ -1,0 +1,12 @@
+,BTC,ETH
+Return % (strategy / buy-and-hold),651.2 / 198.8,898.1 / 307.7
+Sharpe (strategy / buy-and-hold),1.21 / 0.67,1.29 / 0.75
+Max drawdown % (strategy / buy-and-hold),30.2 / 76.6,29.6 / 79.3
+Quarters beaten,12 of 20 (60%),12 of 20 (60%)
+"MC1 trade resampling: P(profit) %, 5th pct return %","96.7, 15.6","98.8, 74.9"
+MC2 parameters: P(profit) %,100.0,100.0
+MC2 parameters: P(Sharpe > buy-and-hold) %,100.0,100.0
+MC2 parameters: 5th pct Sharpe,0.84,1.17
+MC2 parameters: P(quarters beaten > 50%) %,44.5,90.0
+Synthetic markets with positive median return,7 of 10,7 of 10
+ML scorecard: positives / negatives,7 / 2,7 / 2
